@@ -1,0 +1,287 @@
+body{
+    background-color: gray;
+    width: auto;
+    height: auto;
+}
+header{
+    width: 98%;
+    height:80px;
+    background-color: blue;
+    margin: 5px;
+    padding: 5px;
+}
+.cabezera{
+    font-size: 50px;
+    color: white;
+    text-align: center;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+nav{
+    background-color: aqua;
+    width: 500px;
+    height:auto;
+    margin: 5px;
+    padding: 5px;
+    align-items: center;
+}
+.link{
+    width: 300px;
+    height:20px;
+    margin: 5px;
+    padding: 5px;
+}
+button{
+    width: 100%;
+    height: 30px;
+    background-color: aqua;
+    border:none;
+    a{
+        text-decoration: none;
+        color: black;
+    }
+}
+button:hover{
+    background-color: blue;
+}
+section{
+    background-color: aqua;
+    width: 100%;
+    height:100%;
+    margin: 5px;
+    padding: 5px;
+}
+.contenido{
+    width: 300px;
+    height:100%;
+    margin: 5px;
+    padding: 5px;
+    align-items: center;
+    img{
+        margin: 5px;
+        width: 100%;
+        height: auto;
+    }
+}
+.contenedor{
+    display: flex;
+    width: 100%x;
+    height:100%;
+    margin: 5px;
+    padding: 5px
+}
+footer{
+    background-color: aqua;
+    width:100%;
+    height:50px;
+    margin: 5px;
+    padding: 5px;
+    text-align: center;
+}
+#cinco{
+    img{
+        width: 200px;
+        height: 200px;
+    }
+}
+.bandera{
+    border: 3px solid black;
+    width: 395px;
+    height: 240px;
+}
+.rojo{
+    background-color: red;
+    width: auto;
+    height: 80px;
+    color: red;
+}
+.amarillo{
+    background-color: yellow;
+    width: auto;
+    height: 80px;
+    color: yellow;
+
+}
+.verde{
+    background-color: green;
+    width: auto;
+    height: 80px;
+    color: green;
+}
+.cajaP{
+    border: 3px solid black;
+    width: 395px;
+    background-color: blue;
+    height: 240px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.caja1{
+    background-color: beige;
+    width:150px;
+    height:150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: beige;
+}
+.caja2{
+    background-color:chartreuse;
+    width:80px;
+    height:80px;
+    color: chartreuse;
+}
+.flex1{
+    display: flex;
+    justify-content: space-around;
+    margin: 20px;
+}
+.flex2{
+    display: flex;
+    justify-content: space-around;
+    margin: 20px;
+}
+.flex3{
+    display: flex;
+    justify-content: space-around;
+}
+.bandera2{
+    border: 3px solid black;
+    width: 395px;
+    height: 240px;
+    display: flex;
+}
+.rojo2{
+    background-color: red;
+    width: 140px;
+    height: auto;
+    color: red;
+}
+.amarillo2{
+    background-color: yellow;
+    width:140px;
+    height: auto;
+    color: yellow;
+}
+.verde2{
+    background-color: green;
+    width:140px;
+    height: auto;
+    color: green;
+}
+.cir1{
+    border:3px solid black;
+    width: 350px;
+    height: 250px;
+    border-radius: 50%;
+    background-color: red;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.cir2{
+    width: 250px;
+    height: 200px;
+    border-radius: 50%;
+    background-color:darkorchid;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.cir3{
+    background-color: coral;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+}
+
+.formulario{
+    background-color: darkmagenta;
+    margin: 5px;
+    padding:5px;
+    input{
+        width: 200px;
+        height: 30px;
+        margin: 5px;
+        padding: 5px;
+        border-radius: 20px;
+        background-color: aqua;
+    }
+    label{
+        margin: 5px;
+        padding: 5px;
+        font-size: 25px;
+        color: white    
+    }
+    button{
+        border-radius: 20px;
+        width: 100px;
+        height: 30px;
+        margin: 5px;
+        padding: 5px;
+        background-color: aqua;
+    }
+    button:hover{
+        background-color: blueviolet;
+    }
+
+}
+.calculadora{
+    background-color:darkslategray;
+    margin: 5px;
+    padding:5px;
+    label{
+        font-size: 25px;
+        color: white;
+        margin: 5px;
+        padding: 5px
+    }
+    input{
+        width: 200px;
+        height: 30px;
+        margin: 5px;
+        padding: 5px;
+        border-radius: 20px;
+    }
+    button{
+        border-radius: 20px;
+        width: 100px;
+        height: 40px;
+        margin: 5px;
+        padding: 5px;
+        background-color: aqua;
+    }
+    button:hover{
+        background-color:gray;
+    }
+
+}
+#resultado{
+    font-size: 25px;
+    color: black;
+    margin: 5px;
+    padding: 5px;
+}
+.clima{
+    background-color: darkslategray;
+    margin: 5px;
+    padding:5px;
+    input{
+        width: 200px;
+        height: 30px;
+        margin: 5px;
+        padding: 5px;
+        border-radius: 20px;
+    }
+    button{
+        border-radius: 20px;
+        width: 100px;
+        height: 40px;
+        margin: 5px;
+        padding: 5px;
+    }
+    button:hover{
+        background-color:gray;
+    }
+    
+}
